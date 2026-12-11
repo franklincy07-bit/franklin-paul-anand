@@ -136,6 +136,10 @@ education:
 # profile; Women Deliver WCD Ambassadors project page; EFICOR team page
 # ("Member of Society").
 recognition:
+  # ISPP faculty page checked 2026-12-11: lists "Franklin Paul – Visiting Faculty".
+  - title: Visiting Faculty
+    awardedBy: Indian School of Public Policy (ISPP)
+    url: https://www.ispp.org.in/faculty/
   - title: Advisory Board Member
     awardedBy: YIELD Hub
     year: 2026
